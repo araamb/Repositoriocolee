@@ -1,0 +1,137 @@
+Body{margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color:#f4f6f9;
+color: #333;
+}
+
+nav{background-color: #222;
+padding: 40px 20px; 
+text-align: center ;
+}
+
+nav ul{ list-style: none;
+        margin: 0 ;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        gap: 30px;    
+}
+
+nav a {color: white;
+      text-decoration: none;
+      margin:0 15px;
+      font-weight: bold;
+}
+
+nav a:hover{color: #4a90e2}
+
+main{padding:40px 20px;}
+
+.contenedor{max-width: 1000px;
+            margin:auto 
+}
+
+.tarjetas{display: grid;
+         grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+         gap: 20px;
+}
+
+.tarjeta{background: white; 
+         padding: 20px;
+         border-radius: 10px;
+         box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+         transition:transform 0.35 ease;
+}
+
+.tarjeta:hover{transform:translateY(-5px);
+
+}
+footer{background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      
+}
+
+.redes{text-align:center;
+      color:#111;
+      padding:30px;
+}
+
+.redes h3{color: #26AAEB;
+          margin-bottom:20px;
+          font-size:24px;
+}
+
+.redes a{display:inline-block;
+         margin: 10px;
+} 
+.redes img{width: 20px;
+           padding: 12px;
+           border-radius: 30%;
+           background: #222;
+           box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+           transition: all 0.6s ease;
+} 
+.redes img:hover{transform: translateY(-5px)scale(1.2);
+                 box-shadow: 0,8px,20px rgba(0,0,0,0.8);
+            
+}
+
+.contacto{background: #fff;
+         padding: 40px 20px;
+         display: flex;
+         justify-content:center;
+}
+.Formulario-Contacto{background: #fff;
+                     padding:30px 40px;
+                     border-radius:10px;
+                     box-shadow: 0 6px 15px rgba(0, 0,0,0.1);
+                     max-width:500px;
+                     width: 100%;
+
+}
+
+.contacto1 h2{text-align: center;
+              margin-bottom: 25px;
+              color: #333;
+
+}
+
+.Formulario-Contacto label{display: block;
+                           margin-bottom: 5px;
+                           font-weight:bold;
+                           color: #555;
+ }
+
+ .Formulario-Contacto input,
+ .Formulario-Contacto textarea{width: 100%;
+                               padding: 10px 12px;
+                               margin-bottom: 15px;
+                               border: 1px solid #CCC;
+                               border-radius: 6px;
+                               font-size: 14px;
+                               transition: 0.35s;
+
+ }
+ .Formulario-Contacto input:hover,
+ .Formulario-Contacto textarea:hover{border-color: #0077ff;
+                                     box-shadow: 0 0 5px rgba(0,119,255,0.3);
+                                     outline: none;
+ }
+
+ .Formulario-Contacto button{width: 100%;
+                             padding: 12px;
+                             background: #0077ff;
+                             color: #fff;
+                             font-size: 16px;
+                             border: none;
+                             border-radius: 6px;
+                             cursor: pointer;
+                             transition: 0.3s;
+
+ }
+ .Formulario-Contacto button:hover{background: #005bb5;
+
+ }
